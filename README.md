@@ -1,9 +1,5 @@
 # Hi there 👋 I'm Justin
 
-### Wiki
-
-* [jmreina GitHub Wiki](https://github.com/jmreina-mm/jmreina-mm/wiki)
-
 ### 🚀 About Me
 
 - Embedded Connectivity Engineer at Mercury Marine
